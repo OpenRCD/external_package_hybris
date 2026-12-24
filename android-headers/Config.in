@@ -1,0 +1,8 @@
+config BR2_PACKAGE_ANDROID_HEADERS
+	bool "android-headers (API 28 / Android 9)"
+	help
+	  Android 9 (Pie / API 28) platform headers extracted by the
+	  Halium project for building libhybris against Android 9
+	  proprietary vendor libraries (PowerVR, Gralloc, HWComposer).
+
+	  https://github.com/Halium/android-headers
